@@ -1,0 +1,6 @@
+{
+  "name": "MediConnect AI",
+  "description": "Right Doctor. Right Location. Right Time. Smart Healthcare Appointment, Doctor Recommendation & No-Show Prediction System.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

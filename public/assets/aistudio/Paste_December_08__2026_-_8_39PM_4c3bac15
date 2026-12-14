@@ -1,0 +1,1098 @@
+# PROJECT TITLE: MEDICONNECT AI
+## Smart Healthcare Appointment, Doctor Recommendation & No-Show Prediction System
+
+### 1. ROLE AND PROJECT OBJECTIVE
+
+Act as a senior full-stack web developer, UI/UX designer, AI engineer and database architect.
+
+Build a complete, modern, responsive, functional web application named **MediConnect AI – Smart Healthcare Appointment & Scheduling System**.
+
+This project is based on problem statement PS-15: Appointment No-Show Prediction & Smart Scheduling.
+
+The main objective is to reduce missed hospital appointments, improve hospital utilisation, reduce patient waiting times and help patients find suitable doctors based on their health concerns and geographical location.
+
+The application must have THREE major user portals:
+
+1. ADMIN PORTAL
+2. DOCTOR PORTAL
+3. PATIENT PORTAL
+
+Each portal must have separate functionality, dashboards and permissions. All three portals must be connected through a common database so that changes made by the admin or doctors are reflected in the patient portal.
+
+Do not build only a static UI or a landing-page design. Build a functional prototype with working navigation, forms, buttons, search, filters, doctor registration, appointment booking, slot management, voice assistance, hospital locations and sample AI predictions.
+
+### 2. DESIGN AND BRAND IDENTITY
+
+Application name: MediConnect AI
+
+Tagline: "Right Doctor. Right Location. Right Time."
+
+Design a premium, modern healthcare technology platform.
+
+Design requirements:
+
+- Use a professional combination of navy blue, white, light blue and subtle teal.
+- Use a clean medical and AI-inspired visual identity.
+- Use modern typography, rounded cards, soft shadows and attractive icons.
+- Create a professional landing page.
+- Use clear labels and large buttons.
+- Make the interface accessible to elderly people and people with limited reading skills.
+- Make the website responsive on laptops, tablets and mobile phones.
+- Add smooth transitions, hover effects and loading animations.
+- Use consistent spacing, colours and typography throughout the application.
+- Avoid overcrowding the interface.
+- Use healthcare-related illustrations and icons.
+- Create an attractive sidebar for dashboards.
+- Add a notification icon, profile menu and logout option.
+
+The home page must display the MediConnect AI logo, project name, tagline, a short explanation and three large portal cards.
+
+The three cards must be:
+
+1. Admin – Manage the healthcare platform.
+2. Doctor – Manage doctor profiles and appointments.
+3. Patient – Find doctors and book appointments.
+
+Each card must navigate to its respective portal.
+
+### 3. TECHNOLOGY REQUIREMENTS
+
+Build this as a full-stack web application.
+
+Preferred technologies:
+
+Frontend:
+- React.js
+- HTML
+- CSS
+- JavaScript
+- Responsive UI components
+
+Backend:
+- Node.js
+- Server-side API endpoints
+
+Database:
+- Firebase Firestore for shared persistent data.
+- Firebase Authentication for secure user authentication, if available.
+
+AI:
+- Google Gemini API for patient-friendly symptom-to-specialty suggestions.
+- Machine learning architecture for appointment no-show prediction.
+
+Maps:
+- Google Maps Platform for hospital location display, search and directions.
+
+Voice:
+- Web Speech API for speech recognition.
+- SpeechSynthesis API for spoken instructions.
+- Support multiple languages when available in the browser.
+
+Charts:
+- Use Chart.js or Recharts for dashboard analytics.
+
+Keep API keys and confidential credentials on the server side. Never expose Gemini API keys in frontend code.
+
+If a service needs configuration, create the necessary integration points and clearly explain what needs to be enabled. Do not display fake successful API connections.
+
+### 4. HOME PAGE
+
+Create a beautiful home page with:
+
+- MediConnect AI logo.
+- Application name.
+- Tagline.
+- Short project introduction.
+- Three large navigation cards for Admin, Doctor and Patient.
+- AI-powered healthcare introduction.
+- Voice assistance introduction.
+- Smart appointment scheduling introduction.
+- Footer with About, Features, Contact and Privacy Policy.
+
+Include a language selection control in the header.
+
+### 5. ADMIN PORTAL
+
+Create a dedicated Admin Dashboard with secure role-based access.
+
+Admin dashboard overview cards:
+
+- Total registered doctors.
+- Total registered patients.
+- Total hospitals and clinics.
+- Total appointments.
+- Today's appointments.
+- Completed appointments.
+- Cancelled appointments.
+- Predicted high-risk no-shows.
+
+Admin navigation menu:
+
+1. Dashboard
+2. Doctor Management
+3. Patient Management
+4. Hospital Management
+5. Appointment Management
+6. No-Show Prediction
+7. Smart Scheduling
+8. Reports and Analytics
+9. Settings
+
+#### A. Doctor Management
+
+Admin must be able to:
+
+- View all registered doctors.
+- Search doctors by name.
+- Filter doctors by specialization.
+- Filter by state, district and town.
+- View doctor profiles.
+- Approve or reject registrations.
+- Verify medical registration information.
+- Review submitted qualifications and certificates.
+- Update doctor details.
+- Suspend or deactivate profiles.
+- View the doctor's current hospital or clinic.
+- View experience verification status.
+
+Only approved and active doctors should appear in patient search results.
+
+#### B. Patient Management
+
+Admin must be able to:
+
+- View registered patients.
+- Search patients.
+- View appointment history.
+- Update permitted patient details.
+- View cancelled and completed appointments.
+- Manage patient records with appropriate access controls.
+
+#### C. Hospital Management
+
+Admin must be able to:
+
+- Add hospitals and clinics.
+- Edit hospital details.
+- Remove inactive listings.
+- Add hospital names and addresses.
+- Enter state, district, town and village.
+- Save geographical coordinates when available.
+- Add Google Maps links.
+- Connect hospitals with registered doctors.
+
+#### D. Appointment Management
+
+Admin must be able to:
+
+- View all appointments.
+- Search by doctor or patient.
+- Filter by appointment date.
+- Filter by hospital.
+- View booking status.
+- Reschedule or cancel appointments.
+- View available and occupied slots.
+- Monitor appointment utilisation.
+
+#### E. No-Show Prediction Dashboard
+
+Create an AI analytics section showing:
+
+- Total scheduled appointments.
+- Predicted low-risk appointments.
+- Predicted medium-risk appointments.
+- Predicted high-risk appointments.
+- No-show probability for each appointment.
+- Reminder priority.
+- Main contributing factors.
+- Historical attendance trends.
+
+Use charts and graphs.
+
+Provide a table containing:
+
+Patient ID | Appointment ID | Doctor | Appointment Date | No-Show Probability | Risk Category | Reminder Priority
+
+Use sample demonstration records and clearly label them as simulated predictions until a real trained model is connected.
+
+#### F. Smart Scheduling Simulator
+
+Create a simulator for each doctor's daily schedule.
+
+Allow the admin to:
+
+- Select a doctor.
+- Select an appointment date.
+- View existing appointment slots.
+- Enter appointment duration.
+- Simulate alternative slot arrangements.
+- View expected utilisation.
+- Compare the original schedule with the proposed schedule.
+- View estimated patient waiting time.
+- View the effect of high-risk no-show appointments.
+
+Do not automatically overbook patients. Show overbooking only as a controlled simulation with configurable safety limits and a clear warning.
+
+### 6. DOCTOR PORTAL
+
+Create a dedicated Doctor Dashboard.
+
+Doctor navigation menu:
+
+1. Dashboard
+2. My Profile
+3. Professional Verification
+4. Hospital Details
+5. Appointment Schedule
+6. Patient Appointments
+7. Availability Management
+8. Appointment History
+9. No-Show Analytics
+10. Settings
+
+#### A. Doctor Registration
+
+Create a detailed doctor registration form containing:
+
+Personal details:
+- Full name.
+- Profile photograph.
+- Email.
+- Contact number.
+
+Professional details:
+- Medical registration number.
+- Medical registration authority.
+- Medical specialization.
+- Medical qualifications.
+- MBBS, MD, MS or other qualifications.
+- College or university.
+- Graduation year.
+- Medical registration year.
+- Additional certifications.
+- Awards and professional achievements.
+- Relevant professional experience.
+
+Experience verification:
+
+Do not allow doctors to obtain a verified experience badge simply by entering a number.
+
+Collect professional dates and supporting documents for administrative verification.
+
+Show these separate fields:
+
+- Declared experience.
+- Calculated post-qualification experience.
+- Verified experience status.
+- Verification date.
+
+Do not assume that graduation year alone proves clinical experience.
+
+#### B. Current Hospital Details
+
+Doctors must be able to enter:
+
+- Hospital or clinic name.
+- State.
+- District.
+- Town or village.
+- Complete hospital address.
+- Postal code.
+- Google Maps location.
+- Hospital latitude and longitude when available.
+- Working days.
+- Consultation timings.
+- Appointment duration.
+
+Doctors should be able to update their current workplace.
+
+If a doctor changes hospitals, update the doctor listing after the required admin approval.
+
+#### C. Appointment Slot Management
+
+Doctors must be able to:
+
+- Set working days.
+- Set consultation start and end times.
+- Set appointment duration.
+- Generate available appointment slots.
+- Mark slots unavailable.
+- View booked slots.
+- Prevent duplicate bookings.
+- Update availability.
+
+#### D. Doctor Dashboard Overview
+
+Show:
+
+- Today's appointments.
+- Upcoming appointments.
+- Completed appointments.
+- Cancelled appointments.
+- Available slots.
+- Patient appointment details.
+- No-show statistics.
+- Monthly appointment chart.
+
+When a patient books an appointment, it must appear in the doctor's dashboard automatically.
+
+### 7. PATIENT PORTAL
+
+This is the most important user-facing section.
+
+Design the Patient Portal to be extremely simple and accessible.
+
+The patient should not need advanced technical or reading skills to use the application.
+
+Patient navigation:
+
+1. Home
+2. Find a Doctor
+3. Voice Assistant
+4. My Appointments
+5. Hospital Locations
+6. Profile
+7. Help and Guidance
+
+#### A. Language Selection
+
+When a patient enters the portal, display:
+
+"Welcome to MediConnect AI. Please select your preferred language."
+
+Provide language options:
+
+- English
+- Telugu
+- Hindi
+
+Allow the patient to change the language at any time.
+
+Translate interface labels, instructions and voice guidance wherever translations are supported.
+
+#### B. Multilingual Voice Assistant – MEDIVOICE
+
+Create a floating microphone button that is available throughout the patient portal.
+
+The voice assistant must support:
+
+- Speech-to-text.
+- Text-to-speech.
+- Spoken instructions.
+- Language selection.
+- Voice navigation.
+- Confirmation messages.
+- Repeat instructions.
+- Stop speaking button.
+- Text input as a fallback.
+
+Use the Web Speech API where supported.
+
+Use the browser's speech recognition language settings and available speech synthesis voices.
+
+The assistant must explain every step in simple language.
+
+Example interaction:
+
+Portal: "Welcome. Please select your preferred language."
+
+Patient: "Telugu."
+
+Portal: Speaks the next instructions in Telugu if the required voice is available.
+
+Portal: "Please tell me your health problem."
+
+Patient: "I have tooth pain."
+
+Portal: "A dental specialist may be suitable for your concern. Would you like to search for dentists?"
+
+The assistant must also explain how to select a location, view doctors, choose an appointment and confirm a booking.
+
+Add buttons:
+
+- Speak
+- Repeat Instructions
+- Read This Page
+- Stop Voice
+- Change Language
+
+If speech recognition is unsupported, show a clear message and allow typing.
+
+#### C. Patient Symptom Input
+
+Create a simple screen with the heading:
+
+"Tell Us What Health Problem You Are Experiencing"
+
+Provide two input methods:
+
+1. Type your problem.
+2. Speak your problem using the microphone.
+
+Example inputs:
+
+- Tooth pain.
+- Skin irritation.
+- Eye discomfort.
+- Ear pain.
+- Joint discomfort.
+- Heart-related concern.
+
+Include a submit button named "Find Suitable Specialist".
+
+#### D. AI Symptom-to-Specialty Recommendation
+
+Use the Gemini API to analyse the patient's description and suggest an appropriate medical specialty.
+
+Possible specialties:
+
+- Dentist / Dental Specialist.
+- Dermatologist.
+- Ophthalmologist.
+- ENT Specialist.
+- Orthopedist.
+- Cardiologist.
+- General Physician.
+- Neurologist.
+- Pediatrician.
+- Gynecologist.
+- Other appropriate specialties.
+
+The AI must return structured information:
+
+- Patient's entered description.
+- Suggested specialty.
+- Short explanation.
+- Confidence or uncertainty indicator.
+- Safety message.
+- Whether urgent professional evaluation may be needed.
+
+The AI must not provide a confirmed diagnosis, prescribe medicines or recommend treatment.
+
+If the information is insufficient, ask the patient to clarify rather than inventing a conclusion.
+
+If emergency warning signs are identified, clearly direct the patient to seek urgent medical care instead of continuing ordinary appointment booking.
+
+Display this disclaimer:
+
+"This AI feature provides general healthcare navigation assistance only. It does not diagnose medical conditions or replace a qualified healthcare professional."
+
+#### E. Location Selection
+
+After selecting a specialty, show:
+
+"Where would you like to consult a doctor?"
+
+Create location filters:
+
+1. State
+2. District
+3. Town or city
+4. Village
+
+Provide a location search field.
+
+Include a button:
+
+"Use My Current Location"
+
+Request browser geolocation permission only after the patient clicks the button.
+
+If permission is denied, allow manual location selection.
+
+Do not collect precise location unnecessarily.
+
+#### F. Doctor Search and Recommendation
+
+After selecting the location, show the list of approved doctors who match:
+
+- Selected specialization.
+- Selected district.
+- Selected town or village.
+- Current hospital.
+- Active registration status.
+- Available appointment slots.
+
+Create professional doctor cards.
+
+Each doctor card must display:
+
+- Doctor photograph.
+- Doctor name.
+- Medical specialization.
+- Qualifications.
+- Verified experience.
+- Verification badge.
+- Current hospital or clinic.
+- Hospital address.
+- Consultation fees, if available.
+- Available consultation timings.
+- View Profile button.
+- View Hospital Location button.
+- Book Appointment button.
+
+Sort doctors using relevant criteria such as specialization match, location, availability and verified credentials.
+
+Do not fabricate doctor ratings, qualifications, experience or hospital affiliations.
+
+Use fictional demonstration profiles clearly labelled as demo data when no real verified records exist.
+
+#### G. Hospital Location and Google Maps
+
+Integrate Google Maps Platform.
+
+When a patient clicks "View Hospital Location":
+
+- Display the hospital on a map when Maps integration is configured.
+- Show hospital name.
+- Show address.
+- Show a map marker.
+- Provide a directions button.
+- Allow the patient to open Google Maps navigation.
+
+If Google Maps API configuration is unavailable, use a Google Maps search URL based on the hospital's stored address.
+
+Provide a nearby hospital search if supported.
+
+#### H. Appointment Booking
+
+When a patient selects a doctor, open a detailed doctor profile.
+
+Display:
+
+- Doctor details.
+- Verified professional experience.
+- Hospital information.
+- Hospital location.
+- Consultation fees, if available.
+- Available dates.
+- Available time slots.
+
+Create an interactive date and time selection interface.
+
+Allow the patient to:
+
+1. Select a date.
+2. View available slots.
+3. Select a time.
+4. Enter necessary contact information.
+5. Review appointment information.
+6. Confirm the booking.
+
+Prevent double booking by checking slot availability again when confirming the appointment.
+
+After booking, display:
+
+- Appointment ID.
+- Patient name.
+- Doctor name.
+- Specialization.
+- Hospital name.
+- Appointment date.
+- Appointment time.
+- Booking status.
+- Hospital location.
+
+Add a print or download appointment confirmation option if possible.
+
+#### I. My Appointments
+
+Patients should be able to:
+
+- View upcoming appointments.
+- View previous appointments.
+- Cancel appointments.
+- Request rescheduling.
+- Confirm attendance.
+- View appointment status.
+- Receive reminder notifications.
+
+### 8. AI APPOINTMENT NO-SHOW PREDICTION
+
+Implement the main PS-15 feature.
+
+The purpose is to predict the probability that a booked patient may not attend an appointment.
+
+Create a no-show prediction module.
+
+For the prototype, use simulated historical appointment records and a transparent baseline scoring method.
+
+Possible prediction inputs, when available and appropriate:
+
+- Previous appointment attendance history.
+- Previous cancellations.
+- Appointment lead time.
+- Appointment day.
+- Reminder confirmation status.
+- Appointment timing.
+- Relevant scheduling information.
+
+Do not use sensitive personal characteristics such as caste, religion, ethnicity or other protected attributes to assign risk.
+
+The prediction module must generate:
+
+- No-show probability.
+- Low-risk category.
+- Medium-risk category.
+- High-risk category.
+- Main contributing factors.
+- Reminder priority.
+
+Example demonstration:
+
+Appointment A: 15% – Low Risk.
+
+Appointment B: 65% – Medium Risk.
+
+Appointment C: 85% – High Risk.
+
+These are fictional demonstration values and must not be represented as validated model predictions.
+
+Explain why the system assigns a risk category.
+
+Create a reminder priority list so the admin can identify which patients should receive reminders first.
+
+Do not deny patients appointments or provide inferior treatment because of their predicted attendance risk.
+
+#### Machine Learning Upgrade
+
+Design the architecture so that a real model can be connected later.
+
+Use the Medical Appointment No Shows dataset from Kaggle as a possible benchmark dataset.
+
+Suggested future stack:
+
+- Python.
+- Pandas.
+- Scikit-learn.
+- LightGBM.
+- SHAP for explainability.
+- SimPy for scheduling simulation.
+
+The trained model should be evaluated on held-out data.
+
+Success metric: ROC-AUC >= 0.70 as the project target, not a guaranteed result.
+
+Also report:
+
+- Precision.
+- Recall.
+- F1-score.
+- Confusion matrix.
+- Calibration.
+- Fairness evaluation.
+
+Prevent data leakage by excluding information that would only become known after the appointment.
+
+### 9. SMART REMINDER SYSTEM
+
+Create appointment reminders.
+
+Features:
+
+- Upcoming appointment notification.
+- Appointment confirmation reminder.
+- Rescheduling reminder.
+- Cancellation notification.
+- Reminder priority based on predicted no-show probability.
+
+For the prototype, implement in-app notifications and simulated reminder delivery.
+
+Do not claim that SMS, WhatsApp, email or telephone calls have been sent unless those services are actually integrated.
+
+### 10. SMART SCHEDULING AND WAITING-TIME ANALYTICS
+
+Create an intelligent scheduling dashboard.
+
+The system should help improve doctor utilisation and reduce patient waiting time.
+
+Features:
+
+- Daily doctor schedule.
+- Available appointment slots.
+- Occupied appointment slots.
+- Predicted no-show rates.
+- Appointment utilisation percentage.
+- Estimated waiting time.
+- Schedule comparison.
+- Overbooking simulation.
+
+Create charts comparing:
+
+1. Original appointment schedule.
+2. Simulated optimised schedule.
+3. Slot utilisation.
+4. Estimated waiting time.
+5. Predicted missed appointments.
+
+The simulator must respect configurable capacity and waiting-time limits.
+
+Do not automatically overbook real appointments.
+
+### 11. DATABASE STRUCTURE
+
+Use a common database with properly related records.
+
+Create the following collections or equivalent database tables:
+
+USERS:
+- userId
+- fullName
+- email
+- phone
+- role
+- createdAt
+- accountStatus
+
+DOCTORS:
+- doctorId
+- userId
+- fullName
+- photograph
+- medicalRegistrationNumber
+- registrationAuthority
+- specialization
+- qualifications
+- college
+- graduationYear
+- registrationYear
+- certifications
+- declaredExperience
+- calculatedExperience
+- verifiedExperience
+- verificationStatus
+- hospitalId
+- workingDays
+- consultationTimings
+- profileStatus
+
+PATIENTS:
+- patientId
+- fullName
+- age, where required
+- phone
+- preferredLanguage
+- createdAt
+
+HOSPITALS:
+- hospitalId
+- hospitalName
+- hospitalType
+- state
+- district
+- town
+- village
+- fullAddress
+- postalCode
+- latitude
+- longitude
+- mapsUrl
+- status
+
+APPOINTMENTS:
+- appointmentId
+- patientId
+- doctorId
+- hospitalId
+- appointmentDate
+- appointmentTime
+- bookingStatus
+- attendanceStatus
+- createdAt
+- reminderStatus
+- noShowProbability
+- riskCategory
+
+SLOTS:
+- slotId
+- doctorId
+- hospitalId
+- date
+- startTime
+- endTime
+- availabilityStatus
+- appointmentId
+
+PREDICTIONS:
+- predictionId
+- appointmentId
+- probability
+- riskCategory
+- contributingFactors
+- modelVersion
+- predictionTimestamp
+- predictionType
+
+Use appropriate database references and access permissions.
+
+Ensure changes are reflected across the three dashboards.
+
+### 12. AUTHENTICATION AND ACCESS CONTROL
+
+Create separate role-based access for:
+
+- Admin.
+- Doctor.
+- Patient.
+
+Admin must have management permissions.
+
+Doctors must only manage their own professional profiles, availability and authorised appointments.
+
+Patients must only access their own personal appointments and permitted profile details.
+
+Create secure authentication where supported.
+
+For the demonstration, if authentication setup is unavailable, provide clearly labelled demo role entry screens without presenting them as secure production authentication.
+
+Do not expose private patient information to other patients or unauthorised doctors.
+
+Use fictional sample records.
+
+### 13. SAMPLE DEMONSTRATION DATA
+
+Seed the prototype with realistic but fictional records.
+
+Create at least:
+
+- 3 admin dashboard statistics.
+- 10 fictional doctors across different specialties.
+- 5 fictional hospitals or clinics.
+- 10 fictional patients.
+- 15 sample appointment records.
+- Different appointment slots.
+- A mixture of completed, cancelled and upcoming appointments.
+- Different simulated no-show probabilities.
+
+Use Indian-style location data, including sample states, districts, towns and villages.
+
+For example, create sample locations in Andhra Pradesh such as:
+
+- Kurnool.
+- Nandyal.
+- Vijayawada.
+- Guntur.
+- Tirupati.
+
+Use clearly fictional names and clearly label all doctor, patient, hospital and prediction data as demonstration data.
+
+Do not claim that demo doctors are actual registered medical professionals or that demo hospitals are verified real facilities.
+
+### 14. NOTIFICATIONS AND INTERACTION
+
+All important buttons must work.
+
+Examples:
+
+- Admin login.
+- Doctor registration.
+- Patient registration.
+- Approve doctor.
+- Reject doctor.
+- Edit doctor.
+- Add hospital.
+- Update hospital.
+- Search doctor.
+- Filter specialty.
+- Select location.
+- Use microphone.
+- Change language.
+- Repeat instructions.
+- View hospital location.
+- Select appointment date.
+- Select time slot.
+- Confirm appointment.
+- Cancel appointment.
+- View prediction.
+- Run scheduling simulation.
+- Logout.
+
+Display appropriate success, warning and error messages.
+
+Add loading indicators during AI processing.
+
+Never leave important buttons as decorative elements.
+
+### 15. SECURITY, PRIVACY AND MEDICAL SAFETY
+
+This is an educational prototype, not a real clinical system.
+
+Implement these principles:
+
+- Use fictional demonstration patient records.
+- Collect only necessary patient information.
+- Request permission before using microphone or location.
+- Do not store voice recordings unnecessarily.
+- Protect patient records.
+- Use role-based access control.
+- Keep secret API keys on the server.
+- Do not generate medical diagnoses.
+- Do not prescribe medicines.
+- Do not make unsupported treatment recommendations.
+- Direct users with emergency symptoms to urgent professional care.
+- Clearly identify AI-generated information as suggestions.
+- Clearly distinguish verified information from unverified submissions.
+- Do not make discriminatory appointment decisions based on prediction results.
+
+### 16. PROJECT DASHBOARD AND REPORTS
+
+Create a professional analytics dashboard with charts.
+
+Admin analytics:
+
+- Total appointments.
+- Appointment attendance rate.
+- No-show rate.
+- Hospital utilisation.
+- Doctor utilisation.
+- Average waiting time.
+- Reminder priority.
+- Monthly appointment trends.
+
+Doctor analytics:
+
+- Daily appointments.
+- Monthly appointment totals.
+- Attendance statistics.
+- Cancellation statistics.
+- Available slots.
+
+Patient dashboard:
+
+- Upcoming appointments.
+- Appointment history.
+- Booking status.
+- Hospital details.
+- Reminder notifications.
+
+### 17. USER EXPERIENCE REQUIREMENTS
+
+The portal should be easy to understand for first-time users.
+
+Patient interface:
+
+- Large buttons.
+- Large readable text.
+- Simple instructions.
+- Voice guidance.
+- Clear icons.
+- Minimal typing.
+- Step-by-step navigation.
+- Language selection always accessible.
+
+Doctor interface:
+
+- Professional and organised.
+- Easy profile management.
+- Clear appointment calendar.
+- Simple slot management.
+
+Admin interface:
+
+- Data tables.
+- Search and filters.
+- Analytics charts.
+- Clear management actions.
+
+### 18. REQUIRED FINAL APPLICATION FLOW
+
+Implement this complete connected workflow:
+
+1. User opens MediConnect AI.
+2. User chooses Admin, Doctor or Patient.
+3. Admin enters the admin dashboard.
+4. Doctor registers professional information.
+5. Admin verifies the doctor's submitted information.
+6. Admin approves the doctor.
+7. Approved doctor becomes visible to patients.
+8. Doctor adds their current hospital and availability.
+9. Patient enters the patient portal.
+10. Patient chooses a preferred language.
+11. Voice assistant explains how to use the portal.
+12. Patient speaks or types their health concern.
+13. AI suggests a suitable medical specialty.
+14. Patient selects a state, district and town or village.
+15. The system displays matching approved doctors.
+16. Patient views doctor qualifications and verified experience.
+17. Patient views hospital details and Google Maps location.
+18. Patient selects a doctor.
+19. Patient selects an available date and time slot.
+20. Patient confirms the appointment.
+21. The selected slot becomes unavailable to other patients.
+22. The appointment appears in the doctor's dashboard.
+23. The appointment appears in the admin dashboard.
+24. The system generates a clearly labelled no-show risk estimate.
+25. Admin views reminder priorities and scheduling analytics.
+
+### 19. DEVELOPMENT AND IMPLEMENTATION INSTRUCTIONS
+
+Build the application in a structured way.
+
+First, generate the complete frontend and backend architecture.
+
+Then implement all three dashboards.
+
+Then connect the shared database.
+
+Then implement the patient journey.
+
+Then integrate voice guidance.
+
+Then integrate Google Maps.
+
+Then implement the simulated no-show prediction module.
+
+Then implement the smart scheduling simulator.
+
+Do not omit any major portal.
+
+Do not replace working features with static mockup cards.
+
+Do not generate incomplete navigation.
+
+Use reusable components and maintainable code.
+
+If an external integration requires configuration, clearly identify it and provide a working fallback.
+
+If the response or code generation becomes too large, continue building the project in stages while preserving the existing code and functionality.
+
+### 20. FINAL ACCEPTANCE TESTS
+
+Before considering the prototype complete, verify:
+
+1. All three portal cards navigate correctly.
+2. Admin can add and edit doctors.
+3. Admin can approve and reject doctor registrations.
+4. Doctor details are reflected in the patient portal.
+5. Doctors can add and update hospital details.
+6. Doctors can create and manage appointment slots.
+7. Patients can select a preferred language.
+8. Voice instructions work when supported.
+9. Patients can enter a health concern.
+10. The AI suggests an appropriate medical specialty without diagnosing.
+11. Patients can select state, district and town.
+12. Matching doctors are displayed.
+13. Doctor experience verification status is visible.
+14. Hospital addresses are displayed correctly.
+15. Google Maps links work.
+16. Patients can select available appointment slots.
+17. Double booking is prevented.
+18. Confirmed appointments appear in all relevant dashboards.
+19. Admin can view simulated no-show probabilities.
+20. Admin can run a scheduling simulation.
+21. Dashboard statistics update when sample records change.
+22. The interface works on mobile and desktop.
+23. No important button is non-functional.
+24. Demo data is clearly distinguished from real verified data.
+
+### FINAL INSTRUCTION
+
+Build a visually impressive, fully navigable and interactive healthcare web application.
+
+The three portals must be interconnected, and the patient journey must work from symptom entry to appointment confirmation.
+
+Prioritise functional features, professional UI, multilingual accessibility, transparent AI assistance, location-based doctor discovery and the original PS-15 no-show prediction requirement.
+
+Do not stop after creating the landing page. Complete the application and test the major workflows.
+
+The final product should be suitable for a college project demonstration, technical presentation and future development into a more advanced healthcare platform.
